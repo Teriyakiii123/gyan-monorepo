@@ -1,0 +1,17 @@
+services:
+  api-gateway:
+    build: ./apps/api-gateway
+    ports:
+      - "3000:3000"
+
+  app-management:
+    build: ./apps/app-management
+
+  observability:
+    build: ./apps/observability
+
+  postgres:
+    image: postgres:16
+
+  rabbitmq:
+    image: rabbitmq:3-management
